@@ -107,7 +107,7 @@
 
     /* three-dot quick access in the header */
     const dBtn = $('#dotsBtn'), dMenu = $('#dotsMenu');
-    $$('[data-count]').forEach((n) => { n.textContent = countOf(n.dataset.count); });
+    $$('[data-count]', dMenu).forEach((n) => { n.textContent = countOf(n.dataset.count); });
     dBtn.addEventListener('pointerdown', () => { dBtn.dataset.mouse = '1'; });
     dBtn.addEventListener('click', () => { toggleMenu(dBtn, dMenu); delete dBtn.dataset.mouse; });
     $$('[data-filter]', dMenu).forEach((a) => a.addEventListener('click', (e) => {

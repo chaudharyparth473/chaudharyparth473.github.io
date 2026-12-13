@@ -1,6 +1,18 @@
 /* Certificate data. SHA-256 is of the original PDF so each one can be verified. */
 window.CERTS = [
   {
+    "id": "cyberpeace-first-responders",
+    "title": "CyberPeace First Responders & Myth Busters, 10 hrs",
+    "issuer": "CyberPeace Foundation × IAR University",
+    "date": "13 Dec 2026",
+    "cats": [
+      "edu"
+    ],
+    "file": "assets/certs/cyberpeace-first-responders.pdf",
+    "thumb": "assets/certs/thumbs/cyberpeace-first-responders.jpg",
+    "sha": "d874e4c3a16a88087900b99f5c7f983b4f2e570ecd6af66fc410e83decbe481c"
+  },
+  {
     "id": "bca-degree",
     "title": "Bachelor of Computer Applications",
     "issuer": "Kadi Sarva Vishwavidyalaya",
